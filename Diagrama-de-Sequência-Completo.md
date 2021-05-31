@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/LuizFelipeSilva/Projeto-de-Software/main/Diagrama%20de%20Sequ%C3%AAncia.png)
